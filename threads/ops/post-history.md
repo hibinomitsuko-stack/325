@@ -115,15 +115,15 @@ Threadsなら、この3行で足ります。
 - theme: 20テーマNo.2：AIっぽさ
 - type: 20テーマ・夜（AI）
 - text_head: Threads投稿、ChatGPTで書いたのに、結局ぜんぶ書き直してる人。書き直
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 13
 - comments: []
 
 ### 本文
@@ -150,15 +150,15 @@ AIの原文
 - theme: 陰キャほど、Threadsの集客で勝てる
 - type: ②陰キャ型（1投稿完結）
 - text_head: 陰キャほど、Threadsの集客でガチで勝てる。顔出しなしで発信してきてわかった
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 7
 - comments: []
 
 ### 本文
@@ -181,15 +181,15 @@ Threadsの集客に必要なのは、結局はコミュ力じゃなくて「一�
 - theme: 20テーマNo.1：ネタがない
 - type: 20テーマ・朝
 - text_head: Threads、「投稿ネタがない」と手が止まる人。今日聞かれた質問を1つ思い出し
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 2
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 4
 - comments: []
 
 ### 本文
@@ -803,14 +803,21 @@ Threadsでコメントはもらえるのに相談につながらない人、原�
 - type: 体験：受講生の変化（数字の落差）
 - text_head: インスタの運用を、2つの業者さんにお願いした。それでも、反応はほとんどなかった。
 - metrics_fetched: true
-- fetched_at: 2026-11-23 21:40
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 12
+- views: 17
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 12
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -826,7 +833,7 @@ Threadsでコメントはもらえるのに相談につながらない人、原�
 - type: 昼：常識破壊（1スレッド・強い言い切り）
 - text_head: 実績ができてから売ろうとする人は、永遠に実績ができません。実績は、売った人にしか
 - metrics_fetched: true
-- fetched_at: 2026-11-23 21:40
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
 - likes: 1
 - replies: 0
@@ -834,6 +841,13 @@ Threadsでコメントはもらえるのに相談につながらない人、原�
 - quotes: 0
 - shares: 0
 - views: 13
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 13
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -853,14 +867,21 @@ Threadsでコメントはもらえるのに相談につながらない人、原�
 - type: ノウハウ：経験×単純化
 - text_head: デザイナーを8年やってきたけど、読まれる文章の「余白」は、この3つしかない。
 - metrics_fetched: true
-- fetched_at: 2026-11-23 21:40
+- fetched_at: 2026-11-29 20:56
 - analyzed: false
-- likes: 1
+- likes: 2
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 62
+- views: 65
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 62
+- final_fetched: true
 - comments: []
 
 ### 本文
