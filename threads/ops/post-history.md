@@ -113,15 +113,15 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - theme: 20テーマNo.20：発信する時間がない
 - type: 20テーマ・夜
 - text_head: 忙しくて発信が止まる人は、スマホのメモにこの3行だけ残してください。明日のネタを
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 2
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 6
 - comments: []
 
 ### 本文
@@ -151,15 +151,15 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - theme: 顔出ししない人ほど、Threadsで信頼される
 - type: ②陰キャ型（1投稿完結）
 - text_head: 「顔を出さないと、信頼されない」そう思っている人ほど、知ってほしいことがあります
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 4
 - comments: []
 
 ### 本文
@@ -182,15 +182,15 @@ Threadsでは、顔を出さない人のほうが信頼される場面があり�
 - theme: 20テーマNo.3：インスタが重い
 - type: 20テーマ・朝
 - text_head: インスタの画像が作れず、ぐずぐずして今日も発信が止まった人。そんな日は、画像に入
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 8
 - comments: []
 
 ### 本文
@@ -838,14 +838,21 @@ AIの変化のスピードが速くなるほど、「誰が書いたか」で読
 - type: 体験：過去の自分への毒
 - text_head: 「売り込みたくない」と言っていたけれど、本当は断られるのが怖かっただけです。
 - metrics_fetched: true
-- fetched_at: 2026-11-24 22:43
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 20
+- views: 21
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 20
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -860,14 +867,21 @@ AIの変化のスピードが速くなるほど、「誰が書いたか」で読
 - type: 昼：常識破壊（1スレッド・強い言い切り）
 - text_head: 資格を増やせば自信がつく、は幻想です。資格集めは、行動しない理由になっています。
 - metrics_fetched: true
-- fetched_at: 2026-11-24 22:43
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
 - likes: 0
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 6
+- views: 8
+- likes_1d: 0
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 6
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -886,14 +900,21 @@ AIの変化のスピードが速くなるほど、「誰が書いたか」で読
 - type: ノウハウ：書き換え例
 - text_head: Threadsでコメントはもらえるのに相談につながらない人、原因は返信の書き方で
 - metrics_fetched: true
-- fetched_at: 2026-11-24 22:43
+- fetched_at: 2026-11-30 22:40
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 5
+- views: 6
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 5
+- final_fetched: true
 - comments: []
 
 ### 本文
