@@ -115,15 +115,15 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - theme: 20テーマNo.6：読まれてもフォローされない
 - type: 20テーマ・夜
 - text_head: Threads、投稿して閲覧数しか見てない人。この3つの数字を並べると、どこで止
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 14
 - comments: []
 
 ### 本文
@@ -152,15 +152,15 @@ Threads、投稿して閲覧数しか見てない人。この3つの数字を並
 - theme: 機械が苦手な人ほど、AIで投稿がうまくなる
 - type: ②陰キャ型（1投稿完結）
 - text_head: 機械が苦手で、AIを使いこなせる気がしない人へ。実はそのほうが、AIで書く投稿は
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 7
 - comments: []
 
 ### 本文
@@ -182,15 +182,15 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - theme: 20テーマNo.5：伸びが止まった
 - type: 20テーマ・朝
 - text_head: 前に伸びた投稿、もう一度出すのってアリです。ただし、そのまま出さずに1行目だけ変
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 10
 - comments: []
 
 ### 本文
@@ -821,14 +821,21 @@ AIに1行目を作ってもらうときも、渡す一言は1つで足ります�
 - type: AI活用（バズ焼き直し）
 - text_head: ChatGPTに「投稿を作って」、Claudeに「もっとバズる感じに」。頼むたび
 - metrics_fetched: true
-- fetched_at: 2026-11-25 21:55
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
 - likes: 1
 - replies: 4
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 10
+- views: 17
+- likes_1d: 1
+- replies_1d: 4
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 10
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -863,14 +870,21 @@ AIに聞かれて、自分で答えた言葉です。
 - type: ②焼き直し
 - text_head: Threadsで閲覧はあるのに、相談が1件も来ない人。相談につながる投稿は、この
 - metrics_fetched: true
-- fetched_at: 2026-11-25 21:55
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
 - likes: 0
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 24
+- views: 28
+- likes_1d: 0
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 24
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -900,14 +914,21 @@ Threadsで閲覧はあるのに、相談が1件も来ない人。
 - type: ①体験入り
 - text_head: Threads投稿、AIで書くと「なんか他の人と同じような文章」になる人へ。その
 - metrics_fetched: true
-- fetched_at: 2026-11-25 21:55
+- fetched_at: 2026-12-02 06:04
 - analyzed: false
 - likes: 0
 - replies: 4
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 44
+- views: 45
+- likes_1d: 0
+- replies_1d: 4
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 44
+- final_fetched: true
 - comments: []
 
 ### 本文
