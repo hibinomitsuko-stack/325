@@ -111,15 +111,15 @@
 - theme: 20テーマNo.10：実績がなくて書けない
 - type: 20テーマ・朝
 - text_head: 実績がなくても、Threadsで書ける話はあります。私の場合は、修正が何回も続い
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 3
 - comments: []
 
 ### 本文
@@ -148,15 +148,15 @@
 - theme: 20テーマNo.9：1投稿に時間がかかる
 - type: 20テーマ・夜（受講生）
 - text_head: Threadsの1投稿に、約60分かかっていた受講生さんがいます。1ヶ月後には、
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 2
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 8
 - comments: []
 
 ### 本文
@@ -184,15 +184,15 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - theme: 人見知りほど、相談で選ばれる
 - type: ②陰キャ型（1投稿完結）
 - text_head: 話し上手な人より、人見知りのほうが、相談で選ばれることがあります。1年半で70名
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 9
 - comments: []
 
 ### 本文
@@ -215,15 +215,15 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - theme: 20テーマNo.7：告知に反応がない
 - type: 20テーマ・朝
 - text_head: 体験会の告知、日時と残席しか書くことがないと思っている人へ。申し込む前の人が本当
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 16
 - comments: []
 
 ### 本文
@@ -789,14 +789,21 @@ Threads、バズの型どおりに書いても、閲覧が伸びない人。
 - type: ①体験入り
 - text_head: Threadsの投稿づくりをAIに任せて、自分の言葉じゃなくなって何度も直してい
 - metrics_fetched: true
-- fetched_at: 2026-11-27 21:20
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
 - likes: 1
 - replies: 4
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 17
+- views: 19
+- likes_1d: 1
+- replies_1d: 4
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 17
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -834,14 +841,21 @@ AIに任せるほど、「何を任せないか」を決めた人だけが、自
 - type: AI活用（バズ焼き直し）
 - text_head: Threadsの閲覧数を、見て終わりにしている人。ChatGPTやClaudeに
 - metrics_fetched: true
-- fetched_at: 2026-11-26 21:33
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
 - likes: 0
 - replies: 4
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 12
+- likes_1d: 0
+- replies_1d: 4
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -880,14 +894,21 @@ ChatGPTやClaudeに貼るだけで、次に伸びる1本が書ける指示文を
 - type: ②焼き直し
 - text_head: ChatGPTに「Threadsのバズる投稿を書いて」とだけ頼んで、閲覧が伸びな
 - metrics_fetched: true
-- fetched_at: 2026-11-26 21:33
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 17
+- views: 21
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 17
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -919,14 +940,21 @@ AIは、材料を作る係ではなく、並べる係です。
 - type: ①体験入り
 - text_head: 122件全部落ちた提案文が、最初の1行を変えただけで、翌月19件決まりました。T
 - metrics_fetched: true
-- fetched_at: 2026-11-26 21:33
+- fetched_at: 2026-12-03 11:16
 - analyzed: false
 - likes: 0
 - replies: 4
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 12
+- likes_1d: 0
+- replies_1d: 4
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
