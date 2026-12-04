@@ -13,6 +13,8 @@ Codexの仕事は、**3日に1回、3日分（1日3本×3日＝9本）の原稿�
 | `threads/knowledge/08_strategy.md` | 1日3本の枠と、3日サイクルの配分（2026-11-23 版が最新） |
 | `threads/knowledge/10_students.md` | 受講生の成果と書き方のルール |
 | `threads/knowledge/11_tone_rules.md` | 1スレッド目のルール・使わない表現 |
+| `threads/knowledge/12_stories.md` | 体験談のストックと使用回数（同じ話は2週間あける） |
+| `threads/knowledge/13_voice.md` | 読む人の生の言葉（1行目の材料） |
 | `threads/ops/post-history.md` | 投稿済み（閲覧数つき）。重複チェックに使う |
 | `threads/ops/post-queue.md` | 予約分。原稿はここの**末尾**に追加する |
 | `threads/ops/codex-sources.md` | 使った競合投稿の一覧（同じ投稿は二度使わない） |
