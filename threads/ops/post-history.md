@@ -8,15 +8,15 @@
 - theme: 20テーマNo.14：自分のテーマで競合投稿が見つからない
 - type: 20テーマ・夜（リサーチ）
 - text_head: 競合投稿が見つからない人、自分の肩書きで検索していませんか？「米粉パン教室」で探
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 17
 - comments: []
 
 ### 本文
@@ -538,14 +538,21 @@ Threadsなら、この3行で足ります。
 - type: 20テーマ・夜（AI）
 - text_head: Threads投稿、ChatGPTで書いたのに、結局ぜんぶ書き直してる人。書き直
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 13
+- views: 15
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 13
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -573,14 +580,21 @@ AIの原文
 - type: ②陰キャ型（1投稿完結）
 - text_head: 陰キャほど、Threadsの集客でガチで勝てる。顔出しなしで発信してきてわかった
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 7
+- views: 9
+- likes_1d: 0
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 7
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -604,14 +618,21 @@ Threadsの集客に必要なのは、結局はコミュ力じゃなくて「一�
 - type: 20テーマ・朝
 - text_head: Threads、「投稿ネタがない」と手が止まる人。今日聞かれた質問を1つ思い出し
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 4
+- views: 6
+- likes_1d: 0
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 4
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -641,14 +662,21 @@ Threads、「投稿ネタがない」と手が止まる人。今日聞かれた�
 - type: AI実演（焼き直し）
 - text_head: Threadsで発信している人、ClaudeCodeに任せると、投稿の予約から閲
 - metrics_fetched: true
-- fetched_at: 2026-11-28 20:44
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 25
+- views: 27
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 25
+- final_fetched: true
 - comments: []
 
 ### 本文
