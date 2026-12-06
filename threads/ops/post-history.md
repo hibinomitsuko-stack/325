@@ -431,14 +431,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: 20テーマ・夜
 - text_head: 忙しくて発信が止まる人は、スマホのメモにこの3行だけ残してください。明日のネタを
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 1
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 6
+- views: 8
+- likes_1d: 1
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 6
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -469,14 +476,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: ②陰キャ型（1投稿完結）
 - text_head: 「顔を出さないと、信頼されない」そう思っている人ほど、知ってほしいことがあります
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 0
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 4
+- views: 6
+- likes_1d: 0
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 4
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -500,14 +514,21 @@ Threadsでは、顔を出さない人のほうが信頼される場面があり�
 - type: 20テーマ・朝
 - text_head: インスタの画像が作れず、ぐずぐずして今日も発信が止まった人。そんな日は、画像に入
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 10
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
