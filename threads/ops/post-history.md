@@ -326,7 +326,7 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: 20テーマ・夜
 - text_head: Threads、投稿して閲覧数しか見てない人。この3つの数字を並べると、どこで止
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 1
 - replies: 3
@@ -334,6 +334,13 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - quotes: 0
 - shares: 0
 - views: 14
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 14
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -363,7 +370,7 @@ Threads、投稿して閲覧数しか見てない人。この3つの数字を並
 - type: ②陰キャ型（1投稿完結）
 - text_head: 機械が苦手で、AIを使いこなせる気がしない人へ。実はそのほうが、AIで書く投稿は
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 1
 - replies: 0
@@ -371,6 +378,13 @@ Threads、投稿して閲覧数しか見てない人。この3つの数字を並
 - quotes: 0
 - shares: 0
 - views: 7
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 7
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -393,14 +407,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: 20テーマ・朝
 - text_head: 前に伸びた投稿、もう一度出すのってアリです。ただし、そのまま出さずに1行目だけ変
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 10
+- views: 12
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 10
+- final_fetched: true
 - comments: []
 
 ### 本文
