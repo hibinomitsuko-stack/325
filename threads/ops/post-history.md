@@ -219,14 +219,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・夜（受講生）
 - text_head: Threadsの1投稿に、約60分かかっていた受講生さんがいます。1ヶ月後には、
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 11
+- likes_1d: 1
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -255,14 +262,21 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: ②陰キャ型（1投稿完結）
 - text_head: 話し上手な人より、人見知りのほうが、相談で選ばれることがあります。1年半で70名
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 9
+- views: 10
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 9
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -286,7 +300,7 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: 20テーマ・朝
 - text_head: 体験会の告知、日時と残席しか書くことがないと思っている人へ。申し込む前の人が本当
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 3
@@ -294,6 +308,13 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - quotes: 0
 - shares: 0
 - views: 16
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 16
+- final_fetched: true
 - comments: []
 
 ### 本文
