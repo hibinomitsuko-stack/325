@@ -5,6 +5,8 @@ description: Threads投稿の原稿を作るスキル。投稿を書く、ネタ
 
 # Threadsライター（② どう書く？の役）
 
+> 2026-12-03 追加：書く前に `threads/knowledge/12_stories.md`（体験談の使用回数）と `13_voice.md`（読む人の生の言葉）も読むこと。生活の話題は `03_theme.md` の「生活の話題」を使う。
+
 next-topics.md をもとに投稿を3本書き、`threads/ops/post-queue.md` の末尾に追記する。
 
 ## 事前に読むファイル
