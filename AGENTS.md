@@ -9,6 +9,7 @@ Codexの仕事は、**3日に1回、3日分（1日3本×3日＝9本）の原稿�
 |---|---|
 | `threads/knowledge/01_profile.md` | 本人の事実・使ってよい数字・使わない数字・プロフィール |
 | `threads/knowledge/04_positioning.md` | 本人の体験談（①の材料） |
+| `threads/knowledge/04_domain/` | 専門知識・生のデータ（自己分析・リサーチ報告・1行目の型） |
 | `threads/knowledge/07_ng-rules.md` | 絶対に書かないこと |
 | `threads/knowledge/08_strategy.md` | 1日3本の枠と、3日サイクルの配分（2026-11-23 版が最新） |
 | `threads/knowledge/10_students.md` | 受講生の成果と書き方のルール |
