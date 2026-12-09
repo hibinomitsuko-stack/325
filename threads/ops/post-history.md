@@ -8,15 +8,15 @@
 - theme: 20テーマNo.14：自分のテーマで競合投稿が見つからない
 - type: 20テーマ・夜（リサーチ）
 - text_head: 競合投稿が見つからない人、自分の肩書きで検索していませんか？「米粉パン教室」で探
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 17
 - comments: []
 
 ### 本文
@@ -48,15 +48,15 @@
 - theme: ズボラな人ほど、Threadsが続く
 - type: ②陰キャ型（1投稿完結）
 - text_head: ズボラな人がThreadsを続けるコツは、頑張らないことです。AIで1日3本を回
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 3
 - comments: []
 
 ### 本文
@@ -78,15 +78,15 @@ AIで1日3本を回している、ズボラ代表として言います。
 - theme: 20テーマNo.13：誰に向けて書くか決まらない
 - type: 20テーマ・朝
 - text_head: 「忙しい女性へ」と書いたら、誰の顔も浮かばなかった。読む人を1人に決めるには、そ
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 1
+- replies: 3
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 10
 - comments: []
 
 ### 本文
@@ -115,15 +115,22 @@ AIで1日3本を回している、ズボラ代表として言います。
 - theme: 20テーマNo.12：写真はあるけど書くことがない
 - type: 20テーマ・夜
 - text_head: 写真1枚から、Threadsは3本作れます。書く切り口を変えるだけで、同じ写真が
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 0
+- replies: 2
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 6
+- likes_1d: 0
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 5
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -151,15 +158,22 @@ AIで1日3本を回している、ズボラ代表として言います。
 - theme: 営業が苦手な人ほど、Threadsで売れる
 - type: ②陰キャ型（1投稿完結）
 - text_head: 営業が怖くて、2年間、勉強に逃げていました。でも今は、その「営業が苦手」が、Th
-- metrics_fetched: false
-- fetched_at: -
+- metrics_fetched: true
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
-- likes: -
-- replies: -
-- reposts: -
-- quotes: -
-- shares: -
-- views: -
+- likes: 2
+- replies: 0
+- reposts: 0
+- quotes: 0
+- shares: 0
+- views: 4
+- likes_1d: 2
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 3
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -182,14 +196,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・朝
 - text_head: 実績がなくても、Threadsで書ける話はあります。私の場合は、修正が何回も続い
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 3
+- views: 4
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 3
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -219,14 +240,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・夜（受講生）
 - text_head: Threadsの1投稿に、約60分かかっていた受講生さんがいます。1ヶ月後には、
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 11
+- likes_1d: 1
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -255,14 +283,21 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: ②陰キャ型（1投稿完結）
 - text_head: 話し上手な人より、人見知りのほうが、相談で選ばれることがあります。1年半で70名
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 9
+- views: 10
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 9
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -286,7 +321,7 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: 20テーマ・朝
 - text_head: 体験会の告知、日時と残席しか書くことがないと思っている人へ。申し込む前の人が本当
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-08 23:26
 - analyzed: false
 - likes: 1
 - replies: 3
@@ -294,6 +329,13 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - quotes: 0
 - shares: 0
 - views: 16
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 16
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -326,7 +368,7 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - type: 20テーマ・夜
 - text_head: Threads、投稿して閲覧数しか見てない人。この3つの数字を並べると、どこで止
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 1
 - replies: 3
@@ -334,6 +376,13 @@ Threadsの1投稿に、約60分かかっていた受講生さんがいます。1
 - quotes: 0
 - shares: 0
 - views: 14
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 14
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -363,7 +412,7 @@ Threads、投稿して閲覧数しか見てない人。この3つの数字を並
 - type: ②陰キャ型（1投稿完結）
 - text_head: 機械が苦手で、AIを使いこなせる気がしない人へ。実はそのほうが、AIで書く投稿は
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 1
 - replies: 0
@@ -371,6 +420,13 @@ Threads、投稿して閲覧数しか見てない人。この3つの数字を並
 - quotes: 0
 - shares: 0
 - views: 7
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 7
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -393,14 +449,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: 20テーマ・朝
 - text_head: 前に伸びた投稿、もう一度出すのってアリです。ただし、そのまま出さずに1行目だけ変
 - metrics_fetched: true
-- fetched_at: 2026-12-02 06:04
+- fetched_at: 2026-12-07 22:25
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 10
+- views: 12
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 10
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -431,14 +494,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: 20テーマ・夜
 - text_head: 忙しくて発信が止まる人は、スマホのメモにこの3行だけ残してください。明日のネタを
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 1
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 6
+- views: 8
+- likes_1d: 1
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 6
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -469,14 +539,21 @@ AIの文章を自分の言葉に直せるのは、機械に詳しい人より、
 - type: ②陰キャ型（1投稿完結）
 - text_head: 「顔を出さないと、信頼されない」そう思っている人ほど、知ってほしいことがあります
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 0
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 4
+- views: 6
+- likes_1d: 0
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 4
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -500,14 +577,21 @@ Threadsでは、顔を出さない人のほうが信頼される場面があり�
 - type: 20テーマ・朝
 - text_head: インスタの画像が作れず、ぐずぐずして今日も発信が止まった人。そんな日は、画像に入
 - metrics_fetched: true
-- fetched_at: 2026-11-30 22:40
+- fetched_at: 2026-12-06 20:55
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 10
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -538,14 +622,21 @@ Threadsなら、この3行で足ります。
 - type: 20テーマ・夜（AI）
 - text_head: Threads投稿、ChatGPTで書いたのに、結局ぜんぶ書き直してる人。書き直
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 13
+- views: 15
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 13
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -573,14 +664,21 @@ AIの原文
 - type: ②陰キャ型（1投稿完結）
 - text_head: 陰キャほど、Threadsの集客でガチで勝てる。顔出しなしで発信してきてわかった
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 7
+- views: 9
+- likes_1d: 0
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 7
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -604,14 +702,21 @@ Threadsの集客に必要なのは、結局はコミュ力じゃなくて「一�
 - type: 20テーマ・朝
 - text_head: Threads、「投稿ネタがない」と手が止まる人。今日聞かれた質問を1つ思い出し
 - metrics_fetched: true
-- fetched_at: 2026-11-29 20:56
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 4
+- views: 6
+- likes_1d: 0
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 4
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -641,14 +746,21 @@ Threads、「投稿ネタがない」と手が止まる人。今日聞かれた�
 - type: AI実演（焼き直し）
 - text_head: Threadsで発信している人、ClaudeCodeに任せると、投稿の予約から閲
 - metrics_fetched: true
-- fetched_at: 2026-11-28 20:44
+- fetched_at: 2026-12-05 20:57
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 25
+- views: 27
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 25
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -690,14 +802,21 @@ Claude Codeに任せると、投稿の予約から閲覧数の記録まで、全
 - type: ②焼き直し
 - text_head: そのまま使ってOKです。ChatGPTとClaudeを、Threadsの投稿づく
 - metrics_fetched: true
-- fetched_at: 2026-11-28 20:44
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 19
+- views: 21
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 19
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -737,14 +856,21 @@ ChatGPTとClaudeを、Threadsの投稿づくりでモンスター級の相棒に
 - type: ①体験入り（焼き直し）
 - text_head: 本当は、あまり教えたくないやつです…！月7桁を達成した私が、Threadsの投稿
 - metrics_fetched: true
-- fetched_at: 2026-11-28 20:44
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 6
+- views: 8
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 6
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -782,14 +908,21 @@ Claudeに頼んでよかった指示文を、4つ紹介しました。
 - type: 受講生事例
 - text_head: 1本の投稿に、約60分。それでも成約は0件。独学でThreadsを4ヶ月続けてい
 - metrics_fetched: true
-- fetched_at: 2026-11-27 21:20
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 8
+- views: 10
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 8
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -821,14 +954,21 @@ Claudeに頼んでよかった指示文を、4つ紹介しました。
 - type: ②焼き直し
 - text_head: Threads、バズの型どおりに書いても、閲覧が伸びない人。同じ型の投稿が、AI
 - metrics_fetched: true
-- fetched_at: 2026-11-27 21:20
+- fetched_at: 2026-12-04 13:17
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 17
+- views: 20
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 17
+- final_fetched: true
 - comments: []
 
 ### 本文
