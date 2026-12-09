@@ -16,6 +16,7 @@ Codexの仕事は、**3日に1回、3日分（1日3本×3日＝9本）の原稿�
 | `threads/knowledge/11_tone_rules.md` | 1スレッド目のルール・使わない表現 |
 | `threads/knowledge/12_stories.md` | 体験談のストックと使用回数（同じ話は2週間あける） |
 | `threads/knowledge/13_voice.md` | 読む人の生の言葉（1行目の材料） |
+| `threads/knowledge/サンプル記事.md` | 競合で伸びている投稿のストック（型7つ・見せ方3つの見本） |
 | `threads/ops/post-history.md` | 投稿済み（閲覧数つき）。重複チェックに使う |
 | `threads/ops/post-queue.md` | 予約分。原稿はここの**末尾**に追加する |
 | `threads/ops/codex-sources.md` | 使った競合投稿の一覧（同じ投稿は二度使わない） |
