@@ -116,14 +116,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・夜
 - text_head: 写真1枚から、Threadsは3本作れます。書く切り口を変えるだけで、同じ写真が
 - metrics_fetched: true
-- fetched_at: 2026-12-04 13:17
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
 - likes: 0
 - replies: 2
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 5
+- views: 6
+- likes_1d: 0
+- replies_1d: 2
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 5
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -152,14 +159,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: ②陰キャ型（1投稿完結）
 - text_head: 営業が怖くて、2年間、勉強に逃げていました。でも今は、その「営業が苦手」が、Th
 - metrics_fetched: true
-- fetched_at: 2026-12-04 13:17
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
 - likes: 2
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 3
+- views: 4
+- likes_1d: 2
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 3
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -182,14 +196,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・朝
 - text_head: 実績がなくても、Threadsで書ける話はあります。私の場合は、修正が何回も続い
 - metrics_fetched: true
-- fetched_at: 2026-12-03 11:16
+- fetched_at: 2026-12-10 01:43
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 3
+- views: 4
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 3
+- final_fetched: true
 - comments: []
 
 ### 本文
