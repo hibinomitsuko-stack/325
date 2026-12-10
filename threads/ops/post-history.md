@@ -9,14 +9,21 @@
 - type: 20テーマ・夜（リサーチ）
 - text_head: 競合投稿が見つからない人、自分の肩書きで検索していませんか？「米粉パン教室」で探
 - metrics_fetched: true
-- fetched_at: 2026-12-05 20:57
+- fetched_at: 2026-12-11 03:10
 - analyzed: false
 - likes: 0
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 17
+- views: 21
+- likes_1d: 0
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 17
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -49,14 +56,21 @@
 - type: ②陰キャ型（1投稿完結）
 - text_head: ズボラな人がThreadsを続けるコツは、頑張らないことです。AIで1日3本を回
 - metrics_fetched: true
-- fetched_at: 2026-12-04 13:17
+- fetched_at: 2026-12-11 03:10
 - analyzed: false
 - likes: 1
 - replies: 0
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 3
+- views: 10
+- likes_1d: 1
+- replies_1d: 0
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 3
+- final_fetched: true
 - comments: []
 
 ### 本文
@@ -79,14 +93,21 @@ AIで1日3本を回している、ズボラ代表として言います。
 - type: 20テーマ・朝
 - text_head: 「忙しい女性へ」と書いたら、誰の顔も浮かばなかった。読む人を1人に決めるには、そ
 - metrics_fetched: true
-- fetched_at: 2026-12-04 13:17
+- fetched_at: 2026-12-11 03:10
 - analyzed: false
 - likes: 1
 - replies: 3
 - reposts: 0
 - quotes: 0
 - shares: 0
-- views: 10
+- views: 16
+- likes_1d: 1
+- replies_1d: 3
+- reposts_1d: 0
+- quotes_1d: 0
+- shares_1d: 0
+- views_1d: 10
+- final_fetched: true
 - comments: []
 
 ### 本文
